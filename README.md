@@ -1,2 +1,4 @@
-# My-first-GitHub
-My first GitHub project
+# 我的第一个仓库
+你好世界，我是GitHub新手，正在练习。
+- 这是我第一次修改文件
+- 这个仓库用来练手
